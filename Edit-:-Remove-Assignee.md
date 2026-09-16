@@ -28,17 +28,21 @@ CREATE DATABASE IF NOT EXISTS redbeanz CHARACTER SET utf8mb4;
 
 이번 단계에서는 도메인 테이블을 만들지 않습니다. 본인 프로젝트 DB에 접근 가능한 개인 로컬 계정을 사용합니다.
 
-## 2. 환경변수 등록
+## 2. 개인 `.env` 준비 — IDE 공통
 
-IntelliJ의 Run → Edit Configurations에서 해당 Spring 실행 구성을 선택하고 Environment variables에 등록합니다. 항목이 숨겨져 있으면 Modify options에서 표시합니다. 테스트 실행 구성을 별도로 사용하면 그 구성에도 값을 등록합니다.
+#3에서 제공할 `.env.example`을 프로젝트 루트의 `.env`로 복사하고 개인 로컬 MySQL 값을 입력합니다. IntelliJ·VS Code·Eclipse 등에서 별도 환경변수 플러그인 없이 같은 파일을 사용합니다.
 
-| 이름 | 예시 |
-|---|---|
-| `DB_URL` | `jdbc:mysql://localhost:3306/redbeanz` |
-| `DB_USERNAME` | `<개인 로컬 DB 계정>` |
-| `DB_PASSWORD` | `<개인 로컬 DB 비밀번호>` |
+```properties
+DB_URL=jdbc:mysql://localhost:3306/redbeanz
+DB_USERNAME=your_local_username
+DB_PASSWORD=your_local_password
+```
 
-포트가 다르면 URL을 본인 환경에 맞춥니다. 위 꺾쇠 값은 자리표시자입니다. 공통 코드에는 실제 값을 넣지 않습니다. 환경 파일을 만드는 것만으로 Spring이 자동으로 읽는다고 가정하지 않습니다.
+이 파일은 OS 환경변수를 등록하는 스크립트가 아니라 Spring Boot가 Java properties 형식으로 읽는 설정 파일입니다. `export`나 값을 감싸는 따옴표를 사용하지 않습니다. 값에 역슬래시가 있다면 properties 규칙에 따라 이스케이프합니다. 기존 OS·IDE 환경변수에 같은 이름이 있으면 파일보다 우선하므로 중복 설정도 확인합니다.
+
+실행·테스트의 작업 디렉터리는 프로젝트 루트로 맞춥니다. 터미널에서는 루트로 이동한 뒤 실행합니다. 각 IDE의 프로젝트 JDK와 Gradle JVM은 21로 설정합니다.
+
+`.env.example`에는 예시만 넣어 커밋하고, `.gitignore`에는 `/.env`를 추가해 개인 `.env`를 제외합니다. 실제 접속 정보가 들어간 파일은 공유하지 않습니다. 이미 Git이 추적 중인 파일은 ignore만으로 제외되지 않습니다.
 
 ## 3. 공통 연결 설정
 
@@ -46,6 +50,8 @@ MySQL 드라이버와 JPA 의존성은 초기 프로젝트에서 구성합니다
 
 ```yaml
 spring:
+  config:
+    import: "optional:file:./.env[.properties]"
   datasource:
     url: ${DB_URL}
     username: ${DB_USERNAME}
@@ -55,7 +61,7 @@ spring:
       ddl-auto: none
 ```
 
-나머지 작업자는 이 설정에 개인 값을 직접 적어 커밋하지 않습니다. 현재 이 YAML은 안내용이며 실제 파일과 실행 방식은 초기 PR에서 확인합니다.
+Spring Boot가 `.env`를 properties 형식으로 읽어 위 참조에 값을 공급합니다. `optional:`은 파일이 없어도 가져오기 단계에서 중단하지 않는다는 의미이며, 필수 DB 값은 `.env` 또는 환경변수로 제공해야 합니다. 나머지 작업자는 공통 YAML에 개인 값을 직접 적어 커밋하지 않습니다. 현재 이 YAML은 안내용이며 실제 파일과 실행 방식은 초기 PR에서 확인합니다.
 
 ## 4. 실행·연결 확인
 
@@ -70,7 +76,8 @@ spring:
 | Connection refused / 연결 실패 | 로컬 MySQL 실행 여부, localhost·포트 일치 여부 |
 | Access denied | 계정·비밀번호, 해당 계정의 DB 접근 권한 |
 | Unknown database | URL의 DB 이름과 실제 빈 DB 생성 여부 |
-| 환경변수 placeholder 오류 | 변수 이름 오타, 실제 실행 구성에 값이 등록됐는지 |
+| 설정값 placeholder 오류 | `.env` 이름·위치, 작업 디렉터리, import 설정, 변수 이름 오타·누락 |
+| 수정한 값이 적용되지 않음 | 기존 OS·IDE 환경변수 중복, 애플리케이션 재실행 여부 |
 | JDBC 드라이버 오류 | MySQL 드라이버 의존성 추가·Gradle 동기화 여부 |
 
 오류를 공유할 때 접속 정보·비밀값은 제거하고 재현 절차와 오류 종류만 남깁니다.

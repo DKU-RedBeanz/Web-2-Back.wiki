@@ -39,8 +39,8 @@
 
 상세 수행 방법과 제출물은 [Sprint 1](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1)를 기준으로 합니다.
 
-- [ ] 김형빈 (A): 기본 프로젝트·공통 의존성·환경변수 MySQL 연결 설정·검증 코드 구성, 본인 DB에서 SELECT 1 확인 후 PR 병합 [(#3)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
-- [ ] 김형빈 (A): 팀원용 실행 안내 작성·연결 오류 해결 지원·세 사람 결과 취합 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] 김형빈 (A): 기본 프로젝트·공통 의존성·`.env` 가져오기·`.env.example` 제공·개인 `.env` Git 제외·MySQL 연결 설정·검증 코드 구성, 본인 DB에서 SELECT 1 확인 후 PR 병합 [(#3)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
+- [ ] 김형빈 (A): IDE 공통 실행 안내 작성·연결 오류 해결 지원·세 사람 결과 취합 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] 김예진 (B): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] 박승민 (C): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] 멘토: 세 사람의 SELECT 1 결과와 제출물 확인
