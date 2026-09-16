@@ -23,6 +23,5 @@
 - [애자일과 스프린트](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Agile-and-Sprint)
 
 - [TO-DO](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/TODO)
-- [로컬 개발 환경 및 MySQL 연결](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)
 - [서버 아키텍처 및 프로젝트 구성](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture)
 - [ERD 및 AWS RDS 설계](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS)
