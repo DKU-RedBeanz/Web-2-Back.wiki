@@ -28,7 +28,6 @@
 
 - [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
 - [Sprint 0 — 환경 세팅 및 API·데이터 기획](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0)
-- [Sprint 1 — 기본 프로젝트 및 로컬 MySQL 연결](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1)
 
 ## 회의
 
