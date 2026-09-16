@@ -1,1 +1,39 @@
-Welcome to the Web-2-Back wiki!
+# 시작하기
+
+레드빈즈 웹개발 프로젝트 2팀은 **학교 주변 맛집/식당 리뷰 및 평점 사이트**를 만듭니다. 핵심 영역은 학교, 식당, 리뷰·평점, 사용자입니다.
+
+현재는 초기 환경 구성 단계입니다. 이번 과제는 **Week 2 — 기본 프로젝트 및 개인 로컬 MySQL 연결 확인**이며, 구현 완료 상태를 의미하지 않습니다.
+
+## 처음 참여했다면
+
+1. 협업 가이드의 Git 컨벤션과 작업·리뷰 절차를 읽습니다.
+2. [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)에서 본인 역할과 제출물을 확인합니다.
+3. [로컬 환경 안내](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)를 따라 개인 MySQL을 준비합니다.
+
+| 역할 | 담당 방향 |
+|---|---|
+| 학생 A | 초기 프로젝트·연결 설정, 이후 CRUD |
+| 학생 B | 공통 코드로 연결 재현, 이후 CRUD |
+| 학생 C | 공통 코드로 연결 재현, 이후 인증·인가 |
+| 멘토 | 이슈 배정, 설계 지도, 코드 리뷰·병합 |
+
+실제 이름·GitHub 계정·제출 기한은 미정입니다. 상세 과제와 진행 상태는 주차별 과제 및 TO-DO에서 관리합니다.
+
+## 협업 가이드
+
+- [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Git-Convention)
+- [작업 및 코드 리뷰 절차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Work-and-Review)
+
+## 과제
+
+- [과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
+- [Week 2 — 기본 프로젝트 및 로컬 MySQL 연결](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
+
+## 기타
+
+- [TO-DO](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/TODO)
+- [로컬 개발 환경 및 MySQL 연결](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)
+- [서버 아키텍처 및 프로젝트 구성](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture)
+- [ERD 및 AWS RDS 설계](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS)
+
+[저장소·README](https://github.com/DKU-RedBeanz/Web-2-Back) · [Issues](https://github.com/DKU-RedBeanz/Web-2-Back/issues) · [Pull requests](https://github.com/DKU-RedBeanz/Web-2-Back/pulls)

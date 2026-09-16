@@ -1,0 +1,80 @@
+# 로컬 개발 환경 및 MySQL 연결
+
+현재는 초기 프로젝트 구성 전 안내입니다. **로컬 개발·테스트 DB는 각자의 개인 로컬 MySQL**입니다. 팀 공유 AWS RDS는 다음 주 논의 대상입니다.
+
+## 기준 설정
+
+| 항목 | 기준 |
+|---|---|
+| Java | 21 |
+| Spring Boot | 4.1.1 |
+| 빌드 | Gradle · Groovy DSL, 세부 버전은 초기 프로젝트에서 확정 |
+| 패키지 | `com.redbeanz.backend` |
+| Group / Artifact | `com.redbeanz` / `redbeanz-backend` |
+| 패키징 / 설정 | Jar / YAML |
+| MySQL | 개인 로컬 서버, 세부 버전은 멘토·A가 확정 |
+
+## 1. 개인 MySQL 준비
+
+1. 팀에서 버전을 확정하면 해당 버전의 MySQL 서버를 설치하고 실행합니다. Workbench 등의 클라이언트만 설치한 상태와 구분합니다.
+2. 로컬 서버의 호스트·포트와 접속 가능한 계정을 확인합니다.
+3. DB 관리 도구에서 빈 프로젝트 DB를 준비합니다. 아래 명령은 로컬 MySQL에 접속한 후 실행하는 예시입니다.
+
+```sql
+CREATE DATABASE IF NOT EXISTS redbeanz CHARACTER SET utf8mb4;
+```
+
+이번 단계에서는 도메인 테이블을 만들지 않습니다. 본인 프로젝트 DB에 접근 가능한 개인 로컬 계정을 사용합니다.
+
+## 2. 환경변수 등록
+
+IntelliJ의 Run → Edit Configurations에서 해당 Spring 실행 구성을 선택하고 Environment variables에 등록합니다. 항목이 숨겨져 있으면 Modify options에서 표시합니다. 테스트 실행 구성을 별도로 사용하면 그 구성에도 값을 등록합니다.
+
+| 이름 | 예시 |
+|---|---|
+| `DB_URL` | `jdbc:mysql://localhost:3306/redbeanz` |
+| `DB_USERNAME` | `<개인 로컬 DB 계정>` |
+| `DB_PASSWORD` | `<개인 로컬 DB 비밀번호>` |
+
+포트가 다르면 URL을 본인 환경에 맞춥니다. 위 꺾쇠 값은 자리표시자입니다. 공통 코드에는 실제 값을 넣지 않습니다. 환경 파일을 만드는 것만으로 Spring이 자동으로 읽는다고 가정하지 않습니다.
+
+## 3. 공통 연결 설정 — A가 구현
+
+MySQL 드라이버와 JPA 의존성은 초기 프로젝트에서 구성합니다. 아래는 커밋 가능한 환경변수 참조 예시입니다.
+
+```yaml
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: none
+```
+
+B·C는 이 설정에 개인 값을 직접 적어 커밋하지 않습니다. 현재 이 YAML은 안내용이며 실제 파일과 실행 방식은 A의 초기 PR에서 확인합니다.
+
+## 4. 실행·연결 확인
+
+A의 PR 병합 후 같은 dev 코드를 받아 서버를 실행합니다. A는 실제 프로젝트에 맞는 실행 명령과 애플리케이션의 DataSource를 통해 `SELECT 1`을 실행하는 검증 방법을 제공합니다. **현재 실행 명령과 검증 코드는 확정 전**입니다.
+
+성공한 쿼리 결과와 사용한 커밋·검증 절차를 기록합니다. 서버가 켜졌다는 로그 또는 별도 SQL 클라이언트 결과만으로 애플리케이션 연결 성공을 판단하지 않습니다.
+
+## 연결 오류 확인
+
+| 증상 | 확인 지점 |
+|---|---|
+| Connection refused / 연결 실패 | 로컬 MySQL 실행 여부, localhost·포트 일치 여부 |
+| Access denied | 계정·비밀번호, 해당 계정의 DB 접근 권한 |
+| Unknown database | URL의 DB 이름과 실제 빈 DB 생성 여부 |
+| 환경변수 placeholder 오류 | 변수 이름 오타, 실제 실행 구성에 값이 등록됐는지 |
+| JDBC 드라이버 오류 | MySQL 드라이버 의존성 추가·Gradle 동기화 여부 |
+
+오류를 공유할 때 접속 정보·비밀값은 제거하고 재현 절차와 오류 종류만 남깁니다.
+
+[Week 2 제출 기준](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
+
+---
+
+[Home — 시작하기](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Home)
