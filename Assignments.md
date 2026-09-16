@@ -24,8 +24,8 @@
 
 | 주차 | 주제 | 진행 상태 | 제출 기한 |
 |----|---|---|---|
-| [Sprint 0](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0) | 환경 세팅 및 API·데이터 기획 | 2/3 제출 완료·김예진 Gradle 이슈로 대기 | 당시 다음 주 회의 시작 전, 정확한 날짜 미확인 |
-| [Sprint 1](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) | 프로젝트 기반·MySQL·Security 초기 설정·사용자 흐름 정리 | 진행 예정 | 2026-09-23(수) |
+| [1주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0) | 환경 세팅 및 API·데이터 기획 | 2/3 제출 완료·김예진 Gradle 이슈로 대기 | 당시 다음 주 회의 시작 전, 정확한 날짜 미확인 |
+| [2주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) | 프로젝트 기반·MySQL·Security 초기 설정·사용자 흐름 정리 | 진행 예정 | 2026-09-23(수) |
 
 다음 스프린트에는 ERD 설계·RDS 연동을 논의할 예정입니다. 구체적인 과제는 다음 주 회의 후 확정하여 별도 페이지를 추가합니다.
 
