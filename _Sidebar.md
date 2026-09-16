@@ -8,7 +8,13 @@
 ## 과제
 
 - [과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
+- [Week 1 — 환경 세팅 및 API·데이터 기획](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-1)
 - [Week 2 — 기본 프로젝트 및 로컬 MySQL 연결](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
+
+## 회의
+
+- [회의 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meetings)
+- [2026-09-16 — 프로젝트 방향·협업·과제 정리](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meeting-2026-09-16)
 
 ## 기타
 
