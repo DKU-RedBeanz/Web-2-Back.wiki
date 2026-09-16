@@ -23,7 +23,7 @@
 기존 과제와 제출 현황은 보존합니다. 기본 프로젝트 및 개인 로컬 MySQL 연결 과제를 Sprint 1로 관리합니다. GitHub 작업 이슈 4개를 Sprint 1 마일스톤에 연결했습니다.
 
 | 주차 | 주제 | 진행 상태 | 제출 기한 |
-|----|---|---|---|
+|---|---|---|---|
 | [1주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0) | 환경 세팅 및 API·데이터 기획 | 2/3 제출 완료·김예진 Gradle 이슈로 대기 | 당시 다음 주 회의 시작 전, 정확한 날짜 미확인 |
 | [2주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) | 프로젝트 기반·MySQL·Security 초기 설정·사용자 흐름 정리 | 진행 예정 | 2026-09-23(수) |
 
