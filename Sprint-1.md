@@ -5,7 +5,6 @@
 ### 김형빈 (A)
 
 - [ ] Spring 기본 프로젝트·공통 의존성 및 MySQL 연결 설정 구성 [(#3)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
-- [ ] 팀원별 로컬 MySQL 연결 지원·실행 안내 및 결과 확인 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] (선택) 요구사항 정의서 기반 ERD 설계 및 설계 의도 공유
 
 ### 김예진 (B)
