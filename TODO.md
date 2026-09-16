@@ -20,7 +20,7 @@
 - [x] 담당자 확정: A 김형빈 / B 김예진 / C 박승민
 - [x] Sprint 0 제출 현황 확인: 김형빈·박승민 제출 완료, 김예진은 Gradle 이슈로 미제출(멘토 전달 기준)
 
-- [x] [Sprint 1 마일스톤](https://github.com/DKU-RedBeanz/Web-2-Back/milestone/1) 생성 — 2026-09-23(수) 마감, 작업 연결은 추후 진행
+- [x] [Sprint 1 마일스톤](https://github.com/DKU-RedBeanz/Web-2-Back/milestone/1) 생성 — 2026-09-23(수) 마감, 작업 이슈 4개 연결 완료
 - [x] Process 분류와 애자일·스프린트 작성용 페이지 마련
 
 ## 바로 진행할 준비 작업
@@ -29,7 +29,8 @@
 - [ ] dev 브랜치 생성 — **현재 없음**, 담당: 멘토
 - [ ] 브랜치 보호·필수 리뷰 설정 — **현재 main 보호 없음·ruleset 0개**, 담당: 멘토
 - [ ] 담당자 GitHub 계정 확인 — 담당: 멘토
-- [ ] 작업 이슈 생성 및 Assignee 지정 — **현재 열린 작업 이슈 없음**, 담당: 멘토
+- [x] Sprint 1 작업 이슈 4개 생성 및 마일스톤 연결 — [#3](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3), [#4](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4), [#5](https://github.com/DKU-RedBeanz/Web-2-Back/issues/5), [#6](https://github.com/DKU-RedBeanz/Web-2-Back/issues/6)
+- [ ] GitHub 계정 확인 후 실제 Assignee 지정 — 담당: 멘토
 - [ ] MySQL·Gradle 세부 버전 확정 — 담당: 멘토·A
 - [ ] 김예진님의 Gradle 이슈 원인 확인·해결 지원 및 Sprint 0 제출 확인 — 담당: 김예진·멘토
 - [ ] 금일 회의록의 실제 참석자·시간·현장 논의 보완 — **현재 대화 기반 초안**, 담당: 멘토
@@ -49,7 +50,7 @@
 
 **현재 저장소 main에는 문서와 템플릿만 있습니다.** Sprint 1의 개인 환경 구현·연결 결과는 아직 확인되지 않았습니다. Sprint 0 제출 완료와 구분합니다. B·C의 공통 코드 실행은 A의 코드 병합 이후 진행합니다.
 
-이번 주에는 ERD·Entity·도메인 테이블 생성·CRUD·인증 구현·RDS 연동을 하지 않습니다.
+Sprint 1의 최신 작업 범위와 완료 기준은 연결된 이슈를 따릅니다. Security 초기 설정과 사용자 흐름 정리를 포함하며 ERD는 전원 선택 과제입니다. 실제 회원가입·DB 로그인·CRUD·RDS 연결은 제외합니다.
 
 ## 다음 주 및 후속 결정
 
