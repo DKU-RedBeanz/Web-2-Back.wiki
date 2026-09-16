@@ -18,6 +18,8 @@
 
 ## 기타
 
+- [요구사항 정의서](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Requirements)
+
 - [애자일과 스프린트](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Agile-and-Sprint)
 
 - [TO-DO](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/TODO)
