@@ -4,10 +4,10 @@
 
 현재는 초기 환경 구성 단계입니다. 이번 과제는 **Week 2 — 기본 프로젝트 및 개인 로컬 MySQL 연결 확인**이며, 구현 완료 상태를 의미하지 않습니다.
 
-## 처음 참여했다면
+## 온보딩
 
 1. 협업 가이드의 Git 컨벤션과 작업·리뷰 절차를 읽습니다.
-2. [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)에서 본인 역할과 제출물을 확인합니다.
+2. [과제 2](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)에서 본인 역할과 제출물을 확인합니다.
 3. [로컬 환경 안내](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)를 따라 개인 MySQL을 준비합니다.
 
 | 역할 | 담당 방향 |
