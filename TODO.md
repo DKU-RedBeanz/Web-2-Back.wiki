@@ -12,7 +12,7 @@
 - [x] Git 컨벤션 및 작업·코드 리뷰 절차 위키 게시
 - [x] 위키 탐색 구성: 협업 가이드 / Process / 회의 / 기타
 - [x] [Sprint 0 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0) 기록 — 당시 H2 실습과 현재 MySQL 기준 구분
-- [x] [Sprint 1 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) 게시 — 개인 MySQL 연결 확인까지만
+- [x] [Sprint 1 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) 게시 — 공통 프로젝트·MySQL 연결·Security 초기 설정·사용자 흐름 정리
 - [x] [회의 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meetings)과 [금일 회의록 초안](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meeting-2026-09-16) 작성
 - [x] [로컬 환경](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)·[아키텍처 구성안](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture)·[ERD/RDS 준비 문서](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS) 게시
 - [x] README의 상세 안내를 위키로 분리하는 [PR #2 제출](https://github.com/DKU-RedBeanz/Web-2-Back/pull/2)
@@ -39,13 +39,10 @@
 
 상세 수행 방법과 제출물은 [Sprint 1](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1)를 기준으로 합니다.
 
-- [ ] 김형빈 (A): Spring 기본 프로젝트 및 MySQL 드라이버 구성
-- [ ] 김형빈 (A): DB_URL·DB_USERNAME·DB_PASSWORD 환경변수 연결 설정 및 ddl-auto=none 적용
-- [ ] 김형빈 (A): 애플리케이션에서 SELECT 1을 실행하는 확인 방법과 설정 안내 작성
-- [ ] 김형빈 (A): PR 제출 → 멘토 리뷰 → dev 병합
-- [ ] 김형빈 (A): 개인 로컬 MySQL 연결 성공 확인
-- [ ] 김예진 (B): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현
-- [ ] 박승민 (C): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현
+- [ ] 김형빈 (A): 기본 프로젝트·공통 의존성·환경변수 MySQL 연결 설정·검증 코드 구성, 본인 DB에서 SELECT 1 확인 후 PR 병합 [(#3)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
+- [ ] 김형빈 (A): 팀원용 실행 안내 작성·연결 오류 해결 지원·세 사람 결과 취합 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] 김예진 (B): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] 박승민 (C): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] 멘토: 세 사람의 SELECT 1 결과와 제출물 확인
 
 **현재 저장소 main에는 문서와 템플릿만 있습니다.** Sprint 1의 개인 환경 구현·연결 결과는 아직 확인되지 않았습니다. Sprint 0 제출 완료와 구분합니다. B·C의 공통 코드 실행은 A의 코드 병합 이후 진행합니다.
