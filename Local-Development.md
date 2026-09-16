@@ -73,7 +73,7 @@ A의 PR 병합 후 같은 dev 코드를 받아 서버를 실행합니다. A는 �
 
 오류를 공유할 때 접속 정보·비밀값은 제거하고 재현 절차와 오류 종류만 남깁니다.
 
-[Week 2 제출 기준](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
+[Sprint 1 제출 기준](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1)
 
 ---
 

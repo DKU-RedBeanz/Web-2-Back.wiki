@@ -1,6 +1,6 @@
 # ERD 및 AWS RDS 설계
 
-**다음 주 회의 준비 문서**입니다. 현재 ERD·Entity·도메인 테이블·RDS 연결은 미완료이며, Week 2 과제에 포함하지 않습니다.
+**다음 주 회의 준비 문서**입니다. 현재 ERD·Entity·도메인 테이블·RDS 연결은 미완료이며, Sprint 1 과제에 포함하지 않습니다.
 
 ## 도메인·ERD 논의 항목
 
@@ -46,7 +46,7 @@ RDS 연결 이후에도 로컬·테스트 DB를 일괄 공유 DB로 바꾸지 �
 | 후속 작업·담당자 | 회의 후 작성 |
 | 관련 이슈·다음 확인 일정 | 회의 후 작성 |
 
-Week 3 과제는 이 회의에서 범위를 결정한 뒤 [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)에 추가합니다.
+다음 스프린트 과제는 이 회의에서 범위를 결정한 뒤 [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)에 추가합니다.
 
 ---
 

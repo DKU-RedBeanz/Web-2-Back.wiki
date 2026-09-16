@@ -1,6 +1,6 @@
 # 서버 아키텍처 및 프로젝트 구성
 
-이 문서는 **후속 설계를 위한 구성안**입니다. 아래 전체 구조 구현은 Week 2 필수 과제가 아닙니다. 확정 기술은 Java 21·Spring Boot 4.1.1·개인 로컬 MySQL이며 원본 서비스의 버전을 그대로 복사하지 않습니다.
+이 문서는 **후속 설계를 위한 구성안**입니다. 아래 전체 구조 구현은 Sprint 1 필수 과제가 아닙니다. 확정 기술은 Java 21·Spring Boot 4.1.1·개인 로컬 MySQL이며 원본 서비스의 버전을 그대로 복사하지 않습니다.
 
 ## 참고 구조
 
@@ -26,7 +26,7 @@ com.redbeanz.backend
 | Entity | 저장 데이터와 관계 표현 |
 | DTO | 요청·응답 데이터 표현 |
 
-기능 구현 시 기본 흐름은 Controller → Service → Repository이며, 응답은 DTO로 표현하는 방향을 사용합니다. Week 2 연결 확인을 위해 불필요한 Entity·도메인 API를 만들지 않습니다.
+기능 구현 시 기본 흐름은 Controller → Service → Repository이며, 응답은 DTO로 표현하는 방향을 사용합니다. Sprint 1 연결 확인을 위해 불필요한 Entity·도메인 API를 만들지 않습니다.
 
 ## 변경 조율과 향후 역할
 
