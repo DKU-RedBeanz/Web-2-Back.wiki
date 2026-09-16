@@ -4,20 +4,20 @@
 
 ### 김형빈 (A)
 
-- [ ] [Spring 기본 프로젝트 및 공통 의존성 구성](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
-- [ ] [MySQL 환경변수 연결 설정 및 연결 확인 방법·실행 안내 작성](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] Spring 기본 프로젝트 및 공통 의존성 구성 [(#3)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3)
+- [ ] MySQL 환경변수 연결 설정 및 연결 확인 방법·실행 안내 작성 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] (선택) 요구사항 정의서 기반 ERD 설계 및 설계 의도 공유
 
 ### 김예진 (B)
 
-- [ ] [공통 코드로 개인 로컬 MySQL 연결 확인 및 결과 공유](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
-- [ ] [식당을 찾고 리뷰를 남기는 과정을 사용자 입장에서 정리](https://github.com/DKU-RedBeanz/Web-2-Back/issues/6)
+- [ ] 공통 코드로 개인 로컬 MySQL 연결 확인 및 결과 공유 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] 식당을 찾고 리뷰를 남기는 과정을 사용자 입장에서 정리 [(#6)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/6)
 - [ ] (선택) 요구사항 정의서 기반 ERD 설계 및 설계 의도 공유
 
 ### 박승민 (C)
 
-- [ ] [공통 코드로 개인 로컬 MySQL 연결 확인 및 결과 공유](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
-- [ ] [Spring Security 인증·인가 초기 설정](https://github.com/DKU-RedBeanz/Web-2-Back/issues/5)
+- [ ] 공통 코드로 개인 로컬 MySQL 연결 확인 및 결과 공유 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
+- [ ] Spring Security 인증·인가 초기 설정 [(#5)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/5)
 - [ ] (선택) 요구사항 정의서 기반 ERD 설계 및 설계 의도 공유
 
 ## 이번 스프린트
