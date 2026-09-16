@@ -10,7 +10,7 @@
 - [x] 로컬 개발·테스트 DB를 개인 로컬 MySQL로 확정
 - [x] 초기 README와 Issue·PR 템플릿을 main에 반영 — [PR #1 병합 완료](https://github.com/DKU-RedBeanz/Web-2-Back/pull/1)
 - [x] Git 컨벤션 및 작업·코드 리뷰 절차 위키 게시
-- [x] 위키 탐색 구성: 협업 가이드 / 과제 / 회의 / 기타
+- [x] 위키 탐색 구성: 협업 가이드 / Process / 회의 / 기타
 - [x] [Week 1 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-1) 기록 — 당시 H2 실습과 현재 MySQL 기준 구분
 - [x] [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2) 게시 — 개인 MySQL 연결 확인까지만
 - [x] [회의 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meetings)과 [금일 회의록 초안](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meeting-2026-09-16) 작성
@@ -19,6 +19,9 @@
 
 - [x] 담당자 확정: A 김형빈 / B 김예진 / C 박승민
 - [x] Week 1 제출 현황 확인: 김형빈·박승민 제출 완료, 김예진은 Gradle 이슈로 미제출(멘토 전달 기준)
+
+- [x] [Sprint 1 마일스톤](https://github.com/DKU-RedBeanz/Web-2-Back/milestone/1) 생성 — 2026-09-23(수) 마감, 작업 연결은 추후 진행
+- [x] Process 분류와 애자일·스프린트 작성용 페이지 마련
 
 ## 바로 진행할 준비 작업
 
@@ -61,4 +64,4 @@ GitHub 계정과 이슈가 정해지면 각 항목에 계정·이슈 링크를 �
 
 ---
 
-[시작하기](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/시작하기) · [과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
+[시작하기](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/시작하기) · [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)

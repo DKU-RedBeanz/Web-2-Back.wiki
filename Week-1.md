@@ -101,7 +101,7 @@ API·CRUD 구현, 실제 로그인·인가 구현, ERD·운영 DB 설계, AWS RD
 
 김예진님은 Gradle 이슈를 보고했습니다. 오류 메시지와 실행 환경을 확인한 뒤 원인·해결 방법·재제출 결과를 기록합니다. 아직 특정 원인으로 단정하거나 해결 완료로 표시하지 않습니다.
 
-[과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments) · [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
+[Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments) · [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)
 
 ---
 
