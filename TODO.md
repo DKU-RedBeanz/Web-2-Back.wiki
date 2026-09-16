@@ -1,36 +1,61 @@
-# TO-DO
+# TO-DO — 백엔드 프로젝트 준비 체크리스트
 
-프로젝트 전체 준비·결정 사항을 관리합니다. 주차별 상세 수행 내용은 과제 페이지를 기준으로 합니다. 담당자 A/B/C의 실제 계정과 이슈 번호는 아직 미정입니다.
+2026-09-16 기준으로 대화에서 확정한 사항과 GitHub 상태를 반영했습니다. **문서 준비 완료와 학생의 구현·과제 완료는 구분**합니다. 확인하지 못한 제출 결과는 완료로 표시하지 않습니다.
 
-| 준비·결정 항목 | 상태 | 담당 | 관련 문서 |
-|---|---|---|---|
-| dev 생성 | 예정 | 멘토 | [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Git-Convention) |
-| 브랜치 보호·리뷰 규칙 적용 | 예정 | 멘토 | [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Git-Convention) |
-| CI 구성 범위 결정 | 미정 | 멘토·A | [작업 절차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Work-and-Review) |
-| MySQL·Gradle 세부 버전 확정 | 예정 | 멘토·A | [로컬 환경](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development) |
-| 담당 계정·과제 기한·이슈 배정 | 미정 | 멘토 | [과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments) |
-| Spring 초기 프로젝트·DB 연결 | 진행 예정 | A | [Week 2](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2) |
-| 개인 DB 연결 재현 | A 코드 병합 대기 | B·C | [Week 2](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2) |
-| 패키지·공통 설정 책임 확정 | 예정 | 멘토·A/B/C | [아키텍처](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture) |
-| ERD·도메인별 담당 확정 | 다음 주 논의 | 멘토·A/B/C | [ERD·RDS](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS) |
-| API·응답·인증 방식 합의 | 미정 | 멘토·A/B/C | [아키텍처](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture) |
-| 프로젝트 전용 RDS DB·계정·접속 준비 | 다음 주 논의 | 멘토 | [ERD·RDS](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS) |
+## 완료 — 프로젝트 방향과 문서 준비
 
-## 완료 확인 체크리스트
+- [x] 프로젝트명과 목적 확정: 레드빈즈 웹개발 프로젝트 2팀 / 학교 주변 맛집·식당 리뷰 및 평점 사이트
+- [x] 핵심 영역 선정: 학교·식당·리뷰/평점·사용자
+- [x] Java 21·Spring Boot 4.1.1·Gradle Groovy·YAML·기본 패키지 기준 확정
+- [x] 로컬 개발·테스트 DB를 개인 로컬 MySQL로 확정
+- [x] 초기 README와 Issue·PR 템플릿을 main에 반영 — [PR #1 병합 완료](https://github.com/DKU-RedBeanz/Web-2-Back/pull/1)
+- [x] Git 컨벤션 및 작업·코드 리뷰 절차 위키 게시
+- [x] 위키 탐색 구성: 협업 가이드 / 과제 / 회의 / 기타
+- [x] [Week 1 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-1) 기록 — 당시 H2 실습과 현재 MySQL 기준 구분
+- [x] [Week 2 과제](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2) 게시 — 개인 MySQL 연결 확인까지만
+- [x] [회의 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meetings)과 [금일 회의록 초안](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Meeting-2026-09-16) 작성
+- [x] [로컬 환경](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Local-Development)·[아키텍처 구성안](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Architecture)·[ERD/RDS 준비 문서](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/ERD-and-RDS) 게시
+- [x] README의 상세 안내를 위키로 분리하는 [PR #2 제출](https://github.com/DKU-RedBeanz/Web-2-Back/pull/2)
 
-- [ ] dev 생성
-- [ ] 브랜치 보호·리뷰 규칙 설정
-- [ ] CI 구성 범위 확정
-- [ ] MySQL·Gradle 버전 확정
-- [ ] 담당자·기한·이슈 배정
-- [ ] Week 2 완료 기준 충족
-- [ ] 아키텍처·공통 설정 책임 확정
-- [ ] ERD 및 도메인별 담당 확정
-- [ ] API·응답·인증 계약 확정
-- [ ] 프로젝트 전용 RDS 준비 및 연결 확인
+## 바로 진행할 준비 작업
 
-진행 시 표의 상태와 체크리스트를 함께 갱신하고 실제 이슈 링크를 추가합니다. 계획만 세운 항목은 완료로 표시하지 않습니다.
+- [ ] README 정리 PR #2 리뷰 및 병합 — **현재 OPEN, 사용자 리뷰 대기**
+- [ ] dev 브랜치 생성 — **현재 없음**, 담당: 멘토
+- [ ] 브랜치 보호·필수 리뷰 설정 — **현재 main 보호 없음·ruleset 0개**, 담당: 멘토
+- [ ] 실제 담당자 이름·GitHub 계정·Week 2 기한 확정 — 담당: 멘토
+- [ ] 작업 이슈 생성 및 Assignee 지정 — **현재 열린 작업 이슈 없음**, 담당: 멘토
+- [ ] MySQL·Gradle 세부 버전 확정 — 담당: 멘토·A
+- [ ] Week 1 제출물 3종 확인 — **카톡방 제출 여부 미확인**, 담당: 멘토
+- [ ] 금일 회의록의 실제 참석자·시간·현장 논의 보완 — **현재 대화 기반 초안**, 담당: 멘토
+
+## 이번 주 — Week 2 수행
+
+상세 수행 방법과 제출물은 [Week 2](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Week-2)를 기준으로 합니다.
+
+- [ ] A: Spring 기본 프로젝트 및 MySQL 드라이버 구성
+- [ ] A: DB_URL·DB_USERNAME·DB_PASSWORD 환경변수 연결 설정 및 ddl-auto=none 적용
+- [ ] A: 애플리케이션에서 SELECT 1을 실행하는 확인 방법과 설정 안내 작성
+- [ ] A: PR 제출 → 멘토 리뷰 → dev 병합
+- [ ] A: 개인 로컬 MySQL 연결 성공 확인
+- [ ] B: 병합된 동일 코드로 개인 로컬 MySQL 연결 재현
+- [ ] C: 병합된 동일 코드로 개인 로컬 MySQL 연결 재현
+- [ ] 멘토: 세 사람의 SELECT 1 결과와 제출물 확인
+
+**현재 저장소 main에는 문서와 템플릿만 있습니다.** 학생 개인 환경의 구현·제출 여부는 확인되지 않았습니다. B·C의 공통 코드 실행은 A의 코드 병합 이후 진행합니다.
+
+이번 주에는 ERD·Entity·도메인 테이블 생성·CRUD·인증 구현·RDS 연동을 하지 않습니다.
+
+## 다음 주 및 후속 결정
+
+- [ ] ERD 관계·키·제약조건·삭제 정책·평점 집계 방식 결정 — 멘토·팀원
+- [ ] 도메인별 CRUD 담당과 공통 설정 책임 확정 — 멘토·A/B/C
+- [ ] 프로젝트 전용 RDS DB·계정·접속 환경 준비 및 연결 확인 — 멘토, 연결 담당은 회의에서 확정
+- [ ] API 경로·응답 형식·인증 방식 합의 — 멘토·A/B/C
+- [ ] Week 3 과제와 제출 기한 확정·게시 — 멘토
+- [ ] CI 구성 범위 및 담당 결정 — **현재 workflow 0개**, 멘토·A
+
+실제 담당자와 이슈가 정해지면 각 항목에 계정·이슈 링크를 추가합니다. 문서 초안 작성만으로 ERD·RDS·아키텍처 구현을 완료 처리하지 않습니다.
 
 ---
 
-[Home — 시작하기](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Home)
+[시작하기](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/시작하기) · [과제 목록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
