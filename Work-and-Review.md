@@ -95,6 +95,8 @@ git push -u origin config/3-mysql-connection
 3. 어떤 부분을 고쳤는지 설명하고 재리뷰를 요청합니다.
 4. 의견에 다른 생각이 있다면 이유를 적어 함께 결정합니다.
 
+멘토의 승인(Approve)을 받은 뒤에만 병합합니다. 승인 후 코드를 추가로 수정했다면 재리뷰를 요청하고 다시 승인받습니다.
+
 리뷰 중 막혔을 때는 다음처럼 공유하면 됩니다.
 
 > 하려던 일: 개인 MySQL 연결
@@ -104,9 +106,11 @@ git push -u origin config/3-mysql-connection
 
 ## 7. 확인한 코드를 팀 코드에 합쳐요 — 머지
 
-**머지(Merge)**는 확인한 변경을 팀 코드에 합치는 것입니다. 팀원은 PR을 제출하고, 멘토가 리뷰·완료 기준을 확인한 뒤 병합합니다.
+**머지(Merge)**는 확인한 변경을 팀 코드에 합치는 것입니다. **[PR #7](https://github.com/DKU-RedBeanz/Web-2-Back/pull/7)까지는 멘토가 직접 병합했습니다. 그다음 PR부터는 멘토가 리뷰·완료 기준을 확인해 승인하고, PR 작성자가 직접 병합합니다.**
 
-멘토가 완료 조건·최신 수정·충돌·남은 리뷰 의견을 확인한 뒤 Squash Merge합니다. CI가 도입된 뒤에는 해당 체크 성공도 확인합니다. 일부 범위만 끝났다면 이슈를 닫지 않습니다.
+PR 작성자는 base가 `dev`인지, 최신 코드에 멘토의 승인이 있는지, 충돌이나 남은 리뷰 의견이 없는지 확인한 뒤 **Squash and merge**를 선택합니다. CI가 도입된 뒤에는 해당 체크 성공도 확인합니다. 승인 후 코드가 바뀌었다면 다시 승인받기 전에는 병합하지 않습니다. 일부 범위만 끝났다면 이슈를 닫지 않습니다.
+
+`main`·`dev`에 직접 Push하지 않습니다. `dev → main`은 기존 [Git 컨벤션](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Git-Convention)에 따라 **Create a merge commit**으로 병합합니다.
 
 ```bash
 git switch dev

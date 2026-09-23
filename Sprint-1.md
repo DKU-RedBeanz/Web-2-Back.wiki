@@ -42,6 +42,6 @@ MySQL 연결까지 검증한 공통 프로젝트(#3)가 병합되면 팀원별 �
 
 ## 진행 방법
 
-이슈에 진행 상황·질문·결과를 남기고, 코드 변경은 PR로 제출합니다. 코드 변경 없는 연결 재현 결과는 연결 지원 이슈(#4)에 남기면 됩니다. 멘토가 리뷰와 완료 기준을 확인한 뒤 병합·종료합니다.
+이슈에 진행 상황·질문·결과를 남기고, 코드 변경은 PR로 제출합니다. 코드 변경 없는 연결 재현 결과는 연결 지원 이슈(#4)에 남기면 됩니다. [PR #7](https://github.com/DKU-RedBeanz/Web-2-Back/pull/7)까지는 멘토가 병합했으며, 그다음 PR부터는 멘토의 승인 후 PR 작성자가 `dev`에 Squash and merge합니다. 승인 후 코드를 수정했다면 재리뷰를 요청하고 다시 승인받습니다. 완료 기준을 충족한 이슈는 멘토가 종료합니다.
 
 [작업 및 코드 리뷰 절차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Work-and-Review) · [Process](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments) · [Home](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Home)

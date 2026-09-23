@@ -15,9 +15,11 @@
 | 김형빈 (A) | 초기 프로젝트·연결 설정, 이후 CRUD |
 | 김예진 (B) | 공통 코드로 연결 재현, 이후 CRUD |
 | 박승민 (C) | 공통 코드로 연결 재현, 이후 인증·인가 |
-| 멘토 | 이슈 배정, 설계 지도, 코드 리뷰·병합 |
+| 멘토 | 이슈 배정, 설계 지도, 코드 리뷰·승인 |
 
 상세 과제와 진행 상태는 스프린트별 과제 및 TO-DO에서 관리합니다.
+
+[PR #7](https://github.com/DKU-RedBeanz/Web-2-Back/pull/7)까지는 멘토가 병합했습니다. 그다음 PR부터는 멘토의 승인 후 PR 작성자가 `dev`에 Squash and merge하며, 승인 후 코드 수정 시 재리뷰를 요청합니다. 자세한 순서는 [작업 및 코드 리뷰 절차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Work-and-Review)를 따릅니다.
 
 ## 협업 가이드
 

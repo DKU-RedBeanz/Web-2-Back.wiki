@@ -1,6 +1,6 @@
 # TO-DO — 백엔드 프로젝트 준비 체크리스트
 
-2026-09-16 기준으로 대화에서 확정한 사항과 GitHub 상태를 반영했습니다. **문서 준비 완료와 학생의 구현·과제 완료는 구분**합니다. 확인하지 못한 제출 결과는 완료로 표시하지 않습니다.
+2026-09-16 기준으로 대화에서 확정한 사항과 GitHub 상태를 반영했으며, 브랜치 보호·병합 절차와 PR #2·#7 병합 상태는 2026-09-23에 갱신했습니다. **문서 준비 완료와 학생의 구현·과제 완료는 구분**합니다. 확인하지 못한 제출 결과는 완료로 표시하지 않습니다.
 
 ## 완료 — 프로젝트 방향과 문서 준비
 
@@ -25,9 +25,10 @@
 
 ## 바로 진행할 준비 작업
 
-- [ ] README 정리 PR #2 리뷰 및 병합 — **현재 OPEN, 사용자 리뷰 대기**
-- [ ] dev 브랜치 생성 — **현재 없음**, 담당: 멘토
-- [ ] 브랜치 보호·필수 리뷰 설정 — **현재 main 보호 없음·ruleset 0개**, 담당: 멘토
+- [x] README 정리 [PR #2 병합 완료](https://github.com/DKU-RedBeanz/Web-2-Back/pull/2) — 2026-09-19
+- [x] dev 브랜치 생성 — 2026-09-23 존재 확인
+- [x] 브랜치 보호·필수 리뷰 설정 — `main`·`dev`에 PR 및 승인 1명 필수, 코드 변경 커밋 Push 시 기존 승인 해제, 우회 대상 없음 ([활성 규칙](https://github.com/DKU-RedBeanz/Web-2-Back/rules/23856386))
+- [x] 병합 담당 절차 변경 — PR #7까지 멘토가 병합, 이후에는 멘토 승인 후 PR 작성자가 `dev`에 Squash and merge. 승인 후 코드 수정 시 재리뷰·재승인
 - [ ] 담당자 GitHub 계정 확인 — 담당: 멘토
 - [x] Sprint 1 작업 이슈 4개 생성 및 마일스톤 연결 — [#3](https://github.com/DKU-RedBeanz/Web-2-Back/issues/3), [#4](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4), [#5](https://github.com/DKU-RedBeanz/Web-2-Back/issues/5), [#6](https://github.com/DKU-RedBeanz/Web-2-Back/issues/6)
 - [ ] GitHub 계정 확인 후 실제 Assignee 지정 — 담당: 멘토
@@ -45,7 +46,7 @@
 - [ ] 박승민 (C): 병합된 동일 코드로 개인 로컬 MySQL 연결 재현 [(#4)](https://github.com/DKU-RedBeanz/Web-2-Back/issues/4)
 - [ ] 멘토: 세 사람의 SELECT 1 결과와 제출물 확인
 
-**현재 저장소 main에는 문서와 템플릿만 있습니다.** Sprint 1의 개인 환경 구현·연결 결과는 아직 확인되지 않았습니다. Sprint 0 제출 완료와 구분합니다. B·C의 공통 코드 실행은 A의 코드 병합 이후 진행합니다.
+**초기 공통 프로젝트는 [PR #7](https://github.com/DKU-RedBeanz/Web-2-Back/pull/7) 병합으로 `main`에 반영됐으며, 2026-09-23 확인 시 `dev`에도 같은 코드가 있습니다.** B·C는 공통 코드로 개인 로컬 MySQL 연결을 확인합니다. 개인별 연결 결과와 과제 완료 여부는 연결된 이슈에서 확인하며, PR 병합만으로 모두 완료 처리하지 않습니다.
 
 Sprint 1의 최신 작업 범위와 완료 기준은 연결된 이슈를 따릅니다. Security 초기 설정과 사용자 흐름 정리를 포함하며 ERD는 전원 선택 과제입니다. 실제 회원가입·DB 로그인·CRUD·RDS 연결은 제외합니다.
 
