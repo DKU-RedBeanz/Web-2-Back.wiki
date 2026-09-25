@@ -28,10 +28,10 @@
 
 ## Process
 
-- [Sprint 2 — 조회 API 및 회원 기능](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-2)
-
 - [Process — 과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Assignments)
 - [Sprint 0 — 환경 세팅 및 API·데이터 기획](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0)
+- [Sprint 1 — 프로젝트 기반 구성 및 사용자 흐름 정리](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1)
+- [Sprint 2 — 조회 API 및 회원 기능](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-2)
 
 ## 회의
 
