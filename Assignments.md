@@ -4,9 +4,9 @@
 
 ## 현재 스프린트
 
-- [Sprint 1](https://github.com/DKU-RedBeanz/Web-2-Back/milestone/1)
-- 마감 날짜: **2026-09-23(수)**
-- [팀원별 작업 이슈와 배경](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) — 작업 이슈 4개 생성·마일스톤 연결 완료, GitHub Assignee는 계정 확인 후 지정
+- [Sprint 2](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-2)
+- 기간: **2026-09-23(수) ~ 2026-09-30(수)**
+- [팀원별 작업 이슈와 배경](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-2) — 신규 과제 #8·#9·#10, Security #5 계속 진행. GitHub Assignee는 계정 확인 후 지정
 
 ## 과제 컨벤션
 
@@ -29,7 +29,7 @@ IDE 공통 `.env` 로딩·`.env.example` 제공·개인 `.env` Git 제외를 포
 | [1주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-0) | 환경 세팅 및 API·데이터 기획 | 2/3 제출 완료·김예진 Gradle 이슈로 대기 | 당시 다음 주 회의 시작 전, 정확한 날짜 미확인 |
 | [2주차](https://github.com/DKU-RedBeanz/Web-2-Back/wiki/Sprint-1) | 프로젝트 기반·MySQL·Security 초기 설정·사용자 흐름 정리 | 진행 예정 | 2026-09-23(수) |
 
-다음 스프린트에는 ERD 설계·RDS 연동을 논의할 예정입니다. 구체적인 과제는 다음 주 회의 후 확정하여 별도 페이지를 추가합니다.
+Sprint 2는 조회 API·회원 기능과 Security 초기 설정을 진행합니다. 필요한 테이블 설계만 먼저 확인하며 RDS·배포는 이번 필수 범위에서 제외합니다.
 
 ## 스프린트별 과제 양식 — 참고용
 
